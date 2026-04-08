@@ -2,7 +2,6 @@
 .cache/
 __pycache__/
 *.pyc
-analysis_plots/
 data/*.csv
 Zoho Invoice.pdf
 docs/*.pdf
