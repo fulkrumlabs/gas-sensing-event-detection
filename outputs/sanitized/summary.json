@@ -1,0 +1,125 @@
+{
+  "reference_lab": {
+    "public_alias": "Reference Lab",
+    "rows": 7740,
+    "sensor_count": 16,
+    "model_metrics": {
+      "accuracy": 0.9829457364341085,
+      "roc_auc": 0.9977918834415604,
+      "f1": 0.9887899393668016
+    },
+    "top_channels": [
+      {
+        "channel": "S15",
+        "effect_size": 1.6025917448218037,
+        "signal_to_noise": 3.2917115742619987
+      },
+      {
+        "channel": "S14",
+        "effect_size": 1.001615964812523,
+        "signal_to_noise": 2.244318647576979
+      },
+      {
+        "channel": "S12",
+        "effect_size": 0.6078729566628706,
+        "signal_to_noise": 1.7143003659588356
+      },
+      {
+        "channel": "S04",
+        "effect_size": 0.0708364333921541,
+        "signal_to_noise": 1.4472350987435156
+      },
+      {
+        "channel": "S07",
+        "effect_size": 0.10685098112472627,
+        "signal_to_noise": 1.4135288590071071
+      }
+    ],
+    "figure": "reference_lab_effect_size.png"
+  },
+  "field_scenarios": [
+    {
+      "public_alias": "Field Scenario A",
+      "rows": 26796,
+      "sensor_count": 16,
+      "interpretation": "repeatable exposure cycle",
+      "event_count": 7,
+      "duration_mean": 159.42857142857142,
+      "duration_std": 0.4948716593053935,
+      "interval_mean": 3349.3333333333335,
+      "interval_std": 63.33421052024112,
+      "background_energy": 0.0021598774201926803,
+      "peak_energy": 3.890994315276542,
+      "energy_99": 1.4975534377511703,
+      "event_to_background_ratio": 1801.4876573142626,
+      "top_channel_variation": 0.2591279453760608,
+      "top_channels": [
+        {
+          "channel": "S03",
+          "score": 3.365874397811572
+        },
+        {
+          "channel": "S06",
+          "score": 2.8420238608406136
+        },
+        {
+          "channel": "S01",
+          "score": 2.732806867749586
+        },
+        {
+          "channel": "S16",
+          "score": 2.6766901143184816
+        },
+        {
+          "channel": "S08",
+          "score": 2.5571084461759623
+        }
+      ],
+      "figure": "field_scenario_a_timeline.png"
+    },
+    {
+      "public_alias": "Field Scenario B",
+      "rows": 3262,
+      "sensor_count": 16,
+      "interpretation": "short, high-confidence disturbance burst",
+      "event_count": 2,
+      "duration_mean": 196.0,
+      "duration_std": 13.0,
+      "interval_mean": 552.0,
+      "interval_std": 0.0,
+      "background_energy": 0.005928397725024527,
+      "peak_energy": 0.15762993169993278,
+      "energy_99": 0.15131818230199312,
+      "event_to_background_ratio": 26.58895580598463,
+      "top_channel_variation": 0.2121993645518139,
+      "top_channels": [
+        {
+          "channel": "S02",
+          "score": 0.16488805140323276
+        },
+        {
+          "channel": "S16",
+          "score": 0.12848557006297934
+        },
+        {
+          "channel": "S15",
+          "score": 0.12131105648752297
+        },
+        {
+          "channel": "S04",
+          "score": 0.1153754257866392
+        },
+        {
+          "channel": "S05",
+          "score": 0.1152687082580173
+        }
+      ],
+      "figure": "field_scenario_b_timeline.png"
+    }
+  ],
+  "figures": {
+    "geometry": "field_event_geometry.png"
+  },
+  "report": "Conclusive_Signal_Report.md",
+  "event_summary": "event_summary.csv"
+}
